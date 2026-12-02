@@ -1,101 +1,51 @@
-<h1 align="center">Gregorius Reynard Lin</h1>
+# Gregorius Reynard Lin
 
-<p align="center">
-  <strong>AI/ML Engineer</strong> &nbsp;·&nbsp; Post-training and agentic systems &nbsp;·&nbsp; Greater Toronto Area
-</p>
+AI engineer in the Greater Toronto Area. I build AI products and tools for coding agents, and I train small language models.
 
-<p align="center">
-  <a href="https://tapverdict.com">
-    <img src="https://img.shields.io/badge/Verdict-live_product-4F46E5?style=flat-square" alt="Verdict" />
-  </a>
-  <a href="https://www.linkedin.com/in/gregorius-reynard-lin-a0665a261/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gregoriusreynard.lin@dcmail.ca">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+I'm in my final year of the Honours Bachelor of Artificial Intelligence at Durham College (4.86/5.0 GPA). I'm looking for a full-time new-grad role starting spring or summer 2027 in AI/ML or software engineering. I'm authorized to work full-time in Canada on a Post-Graduation Work Permit, so no sponsorship needed.
 
----
+[LinkedIn](https://www.linkedin.com/in/reynardlin) · [tapverdict.com](https://tapverdict.com) · reynardlin1810@gmail.com
 
-I build applied AI that ships to real users, and I care about being able to prove it works. That second half is where most of my time goes: eval harnesses, attribution analysis, and figuring out what a result actually shows.
+## Featured work
 
-Final-year **Honours Bachelor of Artificial Intelligence** at Durham College (GPA 4.92/5.0), graduating June 2027.
+### [Prolonged RL with an LLM overseer](https://github.com/ReynardL/llm-overseer-rl)
 
-## Currently
+I let Claude Fable 5.2 adjust the training settings on the fly while Qwen3-1.7B learned to fix Python bugs. The small model went from solving 21.1% of test tasks to 71.1%, compared to 49.6% with normal training. However, this is one run of each. All of it ran on one 8GB GPU.
 
-**Co-Founder and Founding Engineer** at **[Verdict](https://tapverdict.com)**
-*A no-login PWA that tells you which credit card in your wallet to use, and cites the line in the terms that proves it.*
+Python, PyTorch, Hugging Face TRL
 
-- Sole engineer. Live and public, around 100 users.
-- The LLM pipeline is gated by an eval harness with CI-enforced accuracy thresholds, so no model, prompt, or schema change ships unmeasured.
-- On-device wallet with no per-user datastore, which keeps marginal cost per user near zero.
+### [Verdict](https://tapverdict.com)
 
-**AI Engineering Co-op** at **Intransigense Technologies** (Dealigense)
-*Generative-AI video for an AI marketing CRM.*
+A live, no-login app that tells Canadians which of their credit cards to use for each purchase to maximize cashback. It cites the exact line in the card's terms behind every answer, and AI is only used to classify merchants. I co-founded it and wrote the code. It's at 200+ users.
 
-- Project lead for a 3-person team: sprint planning, design, and direct line to the founder.
-- Built a harness that chains generation, automated editing, and compositing to assemble captioned short-form video from a text prompt.
+Next.js, Vercel
 
-## Selected work
+### Exoshell
 
-| Project | | |
-| :--- | :--- | :--- |
-| **[Web-Agent Distillation](https://github.com/ReynardL/small-4b-web-agent-distillation)** | 4B WebArena agent on one 8GB GPU | SFT tripled success to **24.4%**, then teacher reasoning made it worse. The repo is the diagnosis. |
-| **[Emergent Reasoning](https://github.com/ReynardL/EmergentReasoning)** | DAPO reinforcement learning on Qwen2.5-1.5B | GSM8K **50.4% to 68.0%**, but attribution showed the gain was parse reliability, not reasoning. |
-| **[Abi](https://github.com/ReynardL/Abi-Financial-Assistant)** | Local-first financial agent, 13-tool MCP layer | Merchant names hashed before any LLM call. **Zero raw financial data leaves the machine.** |
-| **[Bankruptcy Predictor](https://github.com/ReynardL/Bankruptcy-predictor)** | XGBoost on 30 financial ratios | **0.94 ROC AUC**, with SHAP attributions so a loan officer can read why. |
-| **[Live Emotion Classifier](https://github.com/ReynardL/EmotionClassifier)** | 5.6M-param CNN with spatial attention | 5 emotions in real time from webcam. |
+A Claude Code plugin that sends coding tasks to several AI coding agents, each working in its own isolated Git clone. A change can't merge until its checks pass and a different model has approved that exact commit. I use it to build itself and my other projects. It's currently a work in progress, and I'm refining it before making it public.
 
-## Toolkit
+Node.js, no dependencies
 
-**Languages**
+## More projects
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
+- **[Emergent Reasoning](https://github.com/ReynardL/EmergentReasoning):** I ran DAPO reinforcement learning on Qwen2.5-1.5B with one 8GB GPU. GSM8K accuracy went from 50.4% to 68.0%, and I traced most of the gain back to answer formatting rather than the reasoning improvement I'd expected.
+- **[Abi](https://github.com/ReynardL/Abi-Financial-Assistant):** A desktop financial assistant with 13 MCP tools. Merchant names are replaced with codes before any model call, so no raw financial data ever reaches the API.
+- **[Bankruptcy Predictor](https://github.com/ReynardL/Bankruptcy-predictor):** XGBoost on 30 financial ratios (0.94 ROC AUC) with SHAP explanations, served with FastAPI on Google Cloud Run.
+- **[Live Emotion Classifier](https://github.com/ReynardL/EmotionClassifier):** A 5.6M-parameter CNN with spatial attention that recognizes five emotions from a live webcam feed.
+- **[Skin-lesion transformers](https://github.com/Sxres/SkinCancerImageClassificationResearch):** A 4-person study of six pretrained vision models on dermoscopy images. I ran most of the experiments and wrote the shared training and evaluation code.
 
-**Machine learning**
+## Experience
 
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/TRL-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="TRL" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-</p>
+- **Research Assistant, Durham College AI Hub (November 2026 to present):** I build AI solutions for client companies, from data analysis and advisory to fully integrated systems.
+- **Co-Founder and Founding Engineer, Verdict (June 2026 to present):** I wrote the code and ran the business outreach.
+- **AI Engineering Intern (co-op), Intransigense Technologies (May to August 2026):** I was project lead on a 3-person engineering team. We built an AI video studio for a marketing CRM, then a social media manager that plans, creates, and publishes a brand's weekly posts.
 
-**LLM tooling**
+## Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP" />
-  <img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Evals-4F46E5?style=flat-square" alt="Evals" />
-</p>
-
-**Backend and infrastructure**
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
-</p>
+| | |
+| :--- | :--- |
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Machine learning | PyTorch, Hugging Face (Transformers, TRL), scikit-learn, XGBoost, TensorFlow, Keras, OpenCV, pandas |
+| LLM tooling | Claude API, OpenAI API, MCP, RAG, evals |
+| Backend and cloud | FastAPI, Node.js, AWS Lambda, Google Cloud, Docker, PostgreSQL, MongoDB |
+| Frontend | React, Next.js, Vue.js, Electron |
